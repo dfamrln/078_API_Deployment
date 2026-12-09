@@ -1,6 +1,7 @@
 # 078_API_Deployment
 
-Praktikum 10 – Pengembangan Web Service
+**Praktikum 10 – Pengembangan Web Service**
+
 REST API Komik dengan autentikasi JWT (Express + Sequelize + PostgreSQL) yang di-deploy ke **Vercel** dengan database **Supabase**.
 
 - **NIM:** 078
